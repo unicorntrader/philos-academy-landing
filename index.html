@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Philo's Academy - Learn Investing. Better.</title>
 
+  <meta name="description" content="Zero to Hero in Investing: 25 modules, 7 case studies, 4 core parts. For beginners and professionals re-discovering their edge.">
+
   <!-- Social -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://philomastery.com">
@@ -859,8 +861,50 @@
     </div>
   </section>
 
-  <!-- Load Testimonials -->
-  <div id="testimonials-container"></div>
+  <!-- Testimonials Section -->
+  <section id="testimonials" style="background:#fff; padding:clamp(56px,9vw,110px) 0;">
+    <div class="container">
+      <h2 class="h2 h2--sm">What Students Say</h2>
+
+      <!-- FEATURED TESTIMONIAL: Yazan -->
+      <div style="max-width:680px; margin:0 auto;">
+        <article style="background:#fff; border:3px solid #F26A1F; border-radius:16px; padding:30px 36px 26px; box-shadow:0 0 0 1px rgba(242,106,31,.15), 0 24px 60px rgba(242,106,31,.25); position:relative;">
+          <!-- Featured badge -->
+          <div style="position:absolute; top:-13px; left:50%; transform:translateX(-50%); background:#F26A1F; color:#fff; font-size:0.68rem; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; padding:4px 16px; border-radius:20px; white-space:nowrap;">
+            ★ Featured Review
+          </div>
+          <!-- Stars -->
+          <div style="display:flex; gap:2px; margin-bottom:14px; justify-content:center;">
+            <span style="color:#F26A1F; font-size:19px;">★</span>
+            <span style="color:#F26A1F; font-size:19px;">★</span>
+            <span style="color:#F26A1F; font-size:19px;">★</span>
+            <span style="color:#F26A1F; font-size:19px;">★</span>
+            <span style="color:#F26A1F; font-size:19px;">★</span>
+          </div>
+          <!-- Quote -->
+          <p style="color:#2C3E4A; font-weight:700; line-height:1.55; font-size:1.05rem; text-align:center; margin-bottom:12px;">
+            What I love about Zero to Hero is the balance between macro context and bottom-up business analysis. The way Philo frames concepts and investment ideas shows how deeply and how long he has thought about them. This kind of perspective only comes from sustained thinking and practice, not textbook theory.
+          </p>
+          <p style="color:#2C3E4A; font-weight:700; line-height:1.55; font-size:1.05rem; text-align:center; margin-bottom:18px;">
+            One of the most valuable parts of the course is the live workshops. The discussions were lively and informative, and they gave me the opportunity to pick Philo's brain on specific investment opportunities and current market dynamics.
+          </p>
+          <!-- Attribution -->
+          <div style="text-align:center; border-top:1px solid #FFD5B8; padding-top:14px;">
+            <p style="font-weight:800; color:#2C3E4A; margin:0 0 3px; font-size:1rem;">Yazan</p>
+            <p style="font-size:0.85rem; color:#F26A1F; font-weight:700; margin:0 0 5px;">Professional Investor</p>
+            <p style="font-size:0.8rem; color:rgba(44,62,74,.75); margin:0;">Written February 24, 2026 &nbsp;·&nbsp; <strong style="color:#F26A1F;">8 months after purchase</strong></p>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <style>
+    @media (max-width: 768px) {
+      #testimonials { padding: 60px 0 !important; }
+    }
+  </style>
 
   <!-- Inside The Course: modules, case studies, and workshops unified in one section -->
   <section id="inside-the-course" class="section-pad bg-cream">
@@ -981,14 +1025,6 @@
         window.addEventListener('load', () => window.scrollTo(0, 0));
       }
     })();
-
-    fetch('/testimonials.html')
-      .then(response => response.text())
-      .then(html => {
-        document.getElementById('testimonials-container').innerHTML = html;
-        if (window.initScrollReveal) window.initScrollReveal(document.getElementById('testimonials-container'));
-      })
-      .catch(error => console.error('Error loading testimonials:', error));
 
     // Scroll reveal: fades in .h2 headings, .reveal elements, and staggers .stagger children
     (function(){

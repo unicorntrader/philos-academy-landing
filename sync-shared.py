@@ -123,10 +123,10 @@ NAV_CSS = '''    /* Fixed nav */
     .topnav-logo img{height:30px;width:auto;display:block}
     .topnav-links{display:flex;align-items:center;gap:clamp(16px,3vw,30px)}
     .topnav-links a{font-weight:600;font-size:15px;letter-spacing:0;color:var(--ink);text-decoration:none}
-    .topnav-links a:hover{color:var(--brand)}
-    .topnav-links a.current, .topnav-mobile-panel a.current{color:var(--brand)}
+    .topnav-links a:hover{color:var(--brand-text)}
+    .topnav-links a.current, .topnav-mobile-panel a.current{color:var(--brand-text)}
     .topnav-links a.topnav-cta{background:var(--brand);color:#fff;padding:10px 20px;border-radius:999px;font-weight:700;white-space:nowrap;transition:background .6s ease,color .6s ease,box-shadow .6s ease}
-    .topnav-links a.topnav-cta:hover{background:#fff;color:var(--brand);box-shadow:inset 0 0 0 2px var(--brand)}
+    .topnav-links a.topnav-cta:hover{background:#fff;color:var(--brand-text);box-shadow:inset 0 0 0 2px var(--brand)}
     body{padding-top:66px}
 
     .topnav-burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:26px;height:20px;background:none;border:none;cursor:pointer;padding:0;flex-shrink:0}
@@ -152,13 +152,13 @@ NAV_CSS = '''    /* Fixed nav */
     .topnav-mobile-panel.open{max-height:400px; border-bottom:1px solid rgba(44,62,74,.08)}
     .topnav-mobile-panel a{padding:13px 22px;font-weight:600;color:var(--ink);text-decoration:none;font-size:1rem;border-top:1px solid rgba(44,62,74,.06)}
     .topnav-mobile-panel a:first-child{border-top:none}
-    .topnav-mobile-panel a:hover{color:var(--brand)}
+    .topnav-mobile-panel a:hover{color:var(--brand-text)}
     .topnav-mobile-panel a.topnav-cta{
       background:var(--brand);color:#fff;text-align:center;border-radius:999px;font-weight:700;
       margin:10px 22px 16px;border-top:none;padding:13px 20px;
       transition:background .6s ease,color .6s ease,box-shadow .6s ease;
     }
-    .topnav-mobile-panel a.topnav-cta:hover{background:#fff;color:var(--brand);box-shadow:inset 0 0 0 2px var(--brand)}
+    .topnav-mobile-panel a.topnav-cta:hover{background:#fff;color:var(--brand-text);box-shadow:inset 0 0 0 2px var(--brand)}
 
     @media (max-width:820px){
       .topnav-links a{display:none}
@@ -174,10 +174,10 @@ FOOTER_CSS = '''    footer{background:var(--cream);padding:clamp(52px,7vw,80px) 
     .footer-brand .mark img{height:36px;width:auto;display:block}
     .footer-brand p{color:var(--ink);font-size:.92rem;line-height:1.5;max-width:32ch;margin:0 0 10px}
     .footer-email{display:inline-block;color:var(--ink);font-size:.92rem;font-weight:600;text-decoration:none}
-    .footer-email:hover{color:var(--brand)}
-    .footer-col h5{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--brand);margin:0 0 14px}
+    .footer-email:hover{color:var(--brand-text)}
+    .footer-col h5{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--brand-text);margin:0 0 14px}
     .footer-col a{display:block;color:var(--ink);opacity:.92;font-size:15px;text-decoration:none;margin-bottom:10px;transition:opacity .2s ease,color .2s ease}
-    .footer-col a:hover{color:var(--brand);opacity:1}
+    .footer-col a:hover{color:var(--brand-text);opacity:1}
     .footer-legal{max-width:1080px;margin:clamp(40px,5vw,60px) auto 0;padding:24px clamp(20px,5vw,48px) 0;border-top:1px solid rgba(44,62,74,.12);color:var(--ink);opacity:.7;font-size:13px;text-align:center}
     @media (max-width:700px){.footer-inner{grid-template-columns:1fr 1fr}}'''
 

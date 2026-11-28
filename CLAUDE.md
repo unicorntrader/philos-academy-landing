@@ -23,6 +23,9 @@ Rules:
   email signup band and "Results, Applied".
 - Orange (`--brand`) is for buttons, eyebrows and highlights. The only orange section is
   the closing CTA.
+- Small orange text (eyebrows, tags, labels, links, active nav) uses `--brand-text`
+  (#BC4A0B), not `--brand` — plain `--brand` is only 2.9:1 on cream and fails WCAG AA.
+  `--brand` stays for buttons, borders, big numbers and icons.
 - No dark container on a dark section, no cream container on a cream section.
 
 ## Copy

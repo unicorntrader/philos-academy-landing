@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /testimonials
 
-Sitemap: https://philomastery.com/sitemap.xml
+Sitemap: https://www.philomastery.com/sitemap.xml

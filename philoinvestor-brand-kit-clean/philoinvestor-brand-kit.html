@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Philoinvestor — Brand Kit</title>
+  <meta name="description" content="The official Philoinvestor brand kit: logos, colours, typography, positioning, products, selected work and media contact information.">
+  <meta name="author" content="Philoinvestor">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://www.philoinvestor.com/brand-kit/">
+
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Philoinvestor">
+  <meta property="og:title" content="Philoinvestor — Brand Kit">
+  <meta property="og:description" content="A guide to the Philoinvestor brand, its products, visual identity and selected work.">
+  <meta property="og:url" content="https://www.philoinvestor.com/brand-kit/">
+  <meta property="og:image" content="REPLACE_WITH_GHOST_HOSTED_OG_IMAGE_URL">
+  <meta property="og:image:alt" content="Philoinvestor brand identity">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- X / Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Philoinvestor — Brand Kit">
+  <meta name="twitter:description" content="A guide to the Philoinvestor brand, its products, visual identity and selected work.">
+  <meta name="twitter:image" content="REPLACE_WITH_GHOST_HOSTED_OG_IMAGE_URL">
+  <meta name="theme-color" content="#ffffff">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --ink: #1d1d1b;
+      --orange: #f8a848;
+      --owl-orange: #fe9525;
+      --academy-navy: #2c3e4a;
+      --academy-orange: #f26a1f;
+      --muted: #6b6b68;
+      --line: rgba(29,29,27,.14);
+      --paper: #fff;
+      --soft: #f7f6f3;
+      --radius: 16px;
+      --content: 1080px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+    body {
+      margin: 0; background: var(--paper); color: var(--ink);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.68; -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration-color: var(--owl-orange); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+    a:hover { color: #b96712; }
+    .page { width: min(var(--content), calc(100% - 44px)); margin: 0 auto; padding: 58px 0 90px; }
+    .eyebrow { color: #a45d12; font-size: .76rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    .hero { padding: 22px 0 34px; border-bottom: 1px solid var(--line); }
+    h1 { margin: 10px 0 14px; max-width: 780px; font-size: clamp(2.6rem, 7vw, 5.4rem); line-height: .98; letter-spacing: -.075em; font-weight: 800; }
+    .intro { max-width: 680px; color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.25rem); }
+    .jump { display: flex; flex-wrap: wrap; gap: 9px; padding: 22px 0 8px; }
+    .jump a { border: 1px solid var(--line); border-radius: 999px; padding: 7px 13px; font-size: .82rem; font-weight: 600; text-decoration: none; }
+    .jump a:hover { border-color: var(--owl-orange); color: var(--ink); }
+    section { padding-top: 62px; }
+    h2 { margin: 0 0 18px; font-size: clamp(1.8rem, 4vw, 2.45rem); line-height: 1.12; letter-spacing: -.055em; }
+    h2:after { content: ""; display: block; width: 42px; height: 3px; margin-top: 13px; background: var(--owl-orange); }
+    h3 { margin: 30px 0 9px; font-size: 1.08rem; letter-spacing: -.02em; }
+    p { margin: 0 0 16px; }
+    .lead { max-width: 760px; font-size: 1.12rem; }
+    .muted { color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; }
+    .logo-card { margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+    .logo-stage { height: 178px; padding: 24px; display: flex; align-items: center; justify-content: center; background: #fff; }
+    .logo-stage img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; }
+    .logo-card figcaption { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 14px; border-top: 1px solid var(--line); font-size: .8rem; }
+    .logo-card figcaption span { font-weight: 650; }
+    .logo-card figcaption a { white-space: nowrap; }
+    .swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 14px; }
+    .swatch { min-width: 0; }
+    .swatch-chip { height: 82px; border: 1px solid var(--line); border-radius: 12px; margin-bottom: 9px; }
+    .swatch b, .swatch code { display: block; font-size: .84rem; }
+    .swatch code { margin-top: 2px; color: var(--muted); font-family: inherit; }
+    .split { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+    .panel { padding: 22px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+    .definition { padding: 23px 25px; border: 1px solid var(--line); border-radius: var(--radius); margin: 12px 0; }
+    .definition .word { font: 700 2rem/1.1 Georgia, serif; letter-spacing: -.04em; }
+    .definition .say { margin: 5px 0 12px; color: var(--muted); font: .82rem ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .definition .meaning { margin: 0; font: 1.05rem/1.5 Georgia, serif; }
+    .manifesto { padding: 28px; border-radius: var(--radius); background: var(--ink); color: #fff; }
+    .manifesto strong { display: block; font-size: clamp(1.6rem, 4vw, 2.6rem); line-height: 1.15; letter-spacing: -.05em; }
+    .manifesto p { margin: 12px 0 0; color: rgba(255,255,255,.72); max-width: 700px; }
+    ul { padding-left: 1.2rem; }
+    li { padding-left: 3px; margin: 7px 0; }
+    .product-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap: 12px; }
+    .product { padding: 18px; border: 1px solid var(--line); border-radius: 14px; }
+    .product b { display: block; margin-bottom: 5px; }
+    .product p { margin: 0; color: var(--muted); font-size: .92rem; }
+    .work-group { padding: 18px 0; border-top: 1px solid var(--line); }
+    .work-group h3 { margin: 0 0 8px; }
+    .quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap: 12px; }
+    blockquote { margin: 0; padding: 19px; border: 1px solid var(--line); border-radius: 14px; font-size: .94rem; }
+    blockquote cite { display: block; margin-top: 12px; color: var(--muted); font-size: .8rem; font-style: normal; font-weight: 700; }
+    .contact { padding: 25px; border-radius: var(--radius); background: var(--soft); }
+    footer { margin-top: 66px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .8rem; }
+    @media (max-width: 640px) {
+      .page { width: min(100% - 30px, var(--content)); padding-top: 34px; }
+      section { padding-top: 46px; }
+      .split { grid-template-columns: 1fr; }
+      .logo-stage { height: 145px; }
+      .logo-card figcaption { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+
+<body>
+<main class="page">
+  <header class="hero">
+    <div class="eyebrow">Philoinvestor · Brand resources</div>
+    <h1>Brand Kit</h1>
+    <p class="intro">A practical guide to the Philoinvestor identity, its products, selected work and the language we use. For media, partners, collaborators and anyone writing about us.</p>
+    <nav class="jump" aria-label="On this page">
+      <a href="#logos">Logos</a><a href="#colours">Colours</a><a href="#typography">Typography</a>
+      <a href="#names">Names</a><a href="#about">About</a><a href="#offering">Offering</a>
+      <a href="#work">Selected work</a><a href="#audience">Audience</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="logos">
+    <h2>Logos</h2>
+    <p class="lead">Use the logos on light backgrounds. Leave clear space around them. Do not stretch, recolour, rotate or add effects.</p>
+    <div class="grid">
+      
+      <figure class="logo-card">
+        <div class="logo-stage"><img src="assets/philoinvestor-wordmark.png" alt="Wordmark" loading="lazy"></div>
+        <figcaption><span>Wordmark</span><a href="assets/philoinvestor-wordmark.png" download="philoinvestor-wordmark.png">Download PNG</a></figcaption>
+      </figure>
+
+      <figure class="logo-card">
+        <div class="logo-stage"><img src="assets/philoinvestor-symbol.png" alt="Symbol" loading="lazy"></div>
+        <figcaption><span>Symbol</span><a href="assets/philoinvestor-symbol.png" download="philoinvestor-symbol.png">Download PNG</a></figcaption>
+      </figure>
+
+      <figure class="logo-card">
+        <div class="logo-stage"><img src="assets/philos-academy-logo.png" alt="Philo&#x27;s Academy" loading="lazy"></div>
+        <figcaption><span>Philo&#x27;s Academy</span><a href="assets/philos-academy-logo.png" download="philos-academy-logo.png">Download PNG</a></figcaption>
+      </figure>
+
+      <figure class="logo-card">
+        <div class="logo-stage"><img src="assets/philos-academy-owl.png" alt="Academy owl" loading="lazy"></div>
+        <figcaption><span>Academy owl</span><a href="assets/philos-academy-owl.png" download="philos-academy-owl.png">Download PNG</a></figcaption>
+      </figure>
+
+      <figure class="logo-card">
+        <div class="logo-stage"><img src="assets/breakout-by-philo.png" alt="Breakout by Philo" loading="lazy"></div>
+        <figcaption><span>Breakout by Philo</span><a href="assets/breakout-by-philo.png" download="breakout-by-philo.png">Download PNG</a></figcaption>
+      </figure>
+
+      <figure class="logo-card">
+        <div class="logo-stage"><img src="assets/downside-by-philo.png" alt="Downside by Philo" loading="lazy"></div>
+        <figcaption><span>Downside by Philo</span><a href="assets/downside-by-philo.png" download="downside-by-philo.png">Download PNG</a></figcaption>
+      </figure>
+
+      <figure class="logo-card">
+        <div class="logo-stage"><img src="assets/no-end-dividend.png" alt="No-End Dividend" loading="lazy"></div>
+        <figcaption><span>No-End Dividend</span><a href="assets/no-end-dividend.png" download="no-end-dividend.png">Download PNG</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="colours">
+    <h2>Colours</h2>
+    <div class="swatches">
+      <div class="swatch"><div class="swatch-chip" style="background:#1d1d1b"></div><b>Philo black</b><code>#1d1d1b</code></div>
+      <div class="swatch"><div class="swatch-chip" style="background:#f8a848"></div><b>Philoinvestor orange</b><code>#f8a848</code></div>
+      <div class="swatch"><div class="swatch-chip" style="background:#fe9525"></div><b>Owl orange</b><code>#fe9525</code></div>
+      <div class="swatch"><div class="swatch-chip" style="background:#2c3e4a"></div><b>Academy navy</b><code>#2c3e4a</code></div>
+      <div class="swatch"><div class="swatch-chip" style="background:#f26a1f"></div><b>Academy orange</b><code>#f26a1f</code></div>
+      <div class="swatch"><div class="swatch-chip" style="background:#fff"></div><b>White</b><code>#ffffff</code></div>
+    </div>
+  </section>
+
+  <section id="typography">
+    <h2>Typography</h2>
+    <div class="panel">
+      <p class="lead"><b>Inter</b></p>
+      <p class="muted">Designed by Rasmus Andersson. Used for headings and body text. Keep typography clean, confident and highly legible.</p>
+      <div style="font-size:clamp(2rem,6vw,4rem);font-weight:800;letter-spacing:-.07em;line-height:1.05">Investing in the<br>Age of Fragility.</div>
+    </div>
+  </section>
+
+  <section id="names">
+    <h2>Names and how to say them</h2>
+    <div class="definition"><p class="word">Philo</p><p class="say">FEE-lo · name</p><p class="meaning">The person behind Philoinvestor. Not “FIE-lo”.</p></div>
+    <div class="definition"><p class="word">philoinvestor</p><p class="say">noun</p><p class="meaning">Someone who invests with a philosophical, educated and unemotional thought process.</p></div>
+    <ul>
+      <li><b>Philoinvestor</b>: one word, capital P. The wordmark logo is all lowercase.</li>
+      <li><b>Philo's Academy</b> and <b>Philo's Library</b>: with the apostrophe.</li>
+      <li><b>No-End Dividend</b>, or <b>NED</b>.</li>
+      <li><b>Breakout by Philo</b> and <b>Downside by Philo</b>.</li>
+      <li><b>Zero to Hero in Investing</b>: the Academy's course.</li>
+    </ul>
+  </section>
+
+  <section id="about">
+    <h2>About Philoinvestor</h2>
+    <div class="manifesto">
+      <strong>Investing in the Age of Fragility.</strong>
+      <p>We invest and make decisions with a philosophical, educated and unemotional thought process. We look at opportunities the way a business owner would, with a no-nonsense approach: quality over quantity.</p>
+    </div>
+    <h3>Voice and lines</h3>
+    <p class="lead">Plain spoken, independent and no-nonsense. Complicated ideas made simple using the 80/20 rule. Memes are welcome when they teach something.</p>
+    <ul><li>Quality &gt; Quantity, always.</li><li>Learn Investing. Better. — Philo's Academy.</li></ul>
+  </section>
+
+  <section id="offering">
+    <h2>Offering</h2>
+    <h3>Philoinvestor</h3>
+    <div class="product-list">
+      <article class="product"><b><a href="https://www.philoinvestor.com/s/no-end-dividend">No-End Dividend (NED)</a></b><p>Our dividend portfolio.</p></article>
+      <article class="product"><b><a href="https://www.philoinvestor.com/s/breakout">Breakout by Philo</a></b><p>Markets from a technical point of view.</p></article>
+      <article class="product"><b><a href="https://www.philoinvestor.com/s/downside-by-philo">Downside by Philo</a></b><p>Stocks and themes with considerable downside.</p></article>
+      <article class="product"><b><a href="https://www.philoinvestor.com/philos-library/">Philo's Library</a></b><p>Our essays, education archive and resources, free to subscribers.</p></article>
+    </div>
+    <p style="margin-top:18px">We also produce individual stock research, big-picture thematic pieces, Big Tech and Big AI, politics and geopolitics, FX, macro and more.</p>
+    <h3>Products</h3>
+    <div class="product-list">
+      <article class="product"><b><a href="https://www.philomastery.com/">Philo's Academy</a></b><p>The course: Zero to Hero in Investing.</p></article>
+      <article class="product"><b><a href="https://cotraderapp.com/">CoTrader3000</a></b><p>Trade analysis, built by Philo.</p></article>
+      <article class="product"><b><a href="https://mobyrisk.com/">Moby Risk</a></b><p>A directory of trading tools, lessons and tutorials.</p></article>
+    </div>
+  </section>
+
+  <section id="work">
+    <h2>Selected work</h2>
+    <div class="work-group">
+      <h3>The Central Bank of Nvidia</h3>
+      <p>We coined the term and wrote the series.</p>
+      <a href="https://www.philoinvestor.com/curation-central-bank-of-nvidia/">Explore the curated series</a>
+    </div>
+    <div class="work-group">
+      <h3>Trump and Bessent, 2024–2025</h3>
+      <ul>
+        <li><a href="https://www.philoinvestor.com/the-brewing-trump-trade/">The Brewing Trump Trade</a>, September 2024</li>
+        <li><a href="https://www.philoinvestor.com/the-spell-of-donald/">The Spell of Donald</a>, November 2024</li>
+        <li><a href="https://www.philoinvestor.com/top-down-trump-and-pushbacks/">Top-Down Trump &amp; Pushbacks</a>, November 2024</li>
+        <li><a href="https://www.philoinvestor.com/trump-ai-trump-trap/">Trump + AI = Trump Trap?</a>, November 2024</li>
+        <li><a href="https://www.philoinvestor.com/the-bessent-pipe-dream/">The Bessent Pipe Dream</a>, November 2024</li>
+        <li><a href="https://www.philoinvestor.com/bessents-detox/">Bessent's Detox</a>, April 2025</li>
+      </ul>
+    </div>
+    <div class="work-group">
+      <h3>Crypto and timing the market</h3>
+      <ul>
+        <li><a href="https://www.philoinvestor.com/dump-your-crypto/">Dump Your Crypto</a>, October 2021</li>
+        <li><a href="https://www.philoinvestor.com/dump-your-crypto-20/">Dump Your Crypto 2.0</a>, December 2024</li>
+        <li><a href="https://www.philoinvestor.com/crypto-winter-just-in-time/">Crypto Winter, just in time</a>, November 2025</li>
+      </ul>
+    </div>
+    <div class="work-group">
+      <h3>Find us</h3>
+      <ul><li><a href="https://www.philoinvestor.com/">philoinvestor.com</a></li><li><a href="https://x.com/philoinvestor">X: @philoinvestor</a></li></ul>
+    </div>
+  </section>
+
+  <section id="audience">
+    <h2>Audience</h2>
+    <p class="lead">Touching 20,000.</p>
+    <p>Retail investors, traders, family offices, institutionals and thinking business people. Featured publication on Substack in April 2024.</p>
+    <h3>What readers say</h3>
+    <div class="quotes">
+      <blockquote>“Probably one of the best investment newsletters out there right now. One of the last original thinkers on fintwit?”<cite>Polymath Investor</cite></blockquote>
+      <blockquote>“@philoinvestor is the best. Read his Netflix piece back in 2022 after Ackman sold.”<cite>The Klendathu Cap</cite></blockquote>
+      <blockquote>“The only ‘macro’ commentator that does not change opinion every month, and has been right so far.”<cite>Olivier</cite></blockquote>
+      <blockquote>“Not enough credit goes @philoinvestor, who took the other side of the $NVO widespread consensus at the peak of euphoria last summer.”<cite>Tiho Brkan</cite></blockquote>
+      <blockquote>“I always enjoy the articles and the subscription has been worth every dollar.”<cite>Cenovia Capital</cite></blockquote>
+      <blockquote>“Great article by @philoinvestor — note the original posting date of Oct. 2021. Nailed it!”<cite>EdgyFin</cite></blockquote>
+      <blockquote>“Bravo @philoinvestor, great thread. All investors in cyclicals should read this.”<cite>Le Shrub</cite></blockquote>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Work with us</h2>
+    <div class="contact">
+      <p class="lead">For affiliation, interviews and media enquiries:</p>
+      <p><a href="mailto:thinker@philoinvestor.com"><b>thinker@philoinvestor.com</b></a></p>
+    </div>
+  </section>
+
+  <footer>Philoinvestor · Brand Kit · <a href="https://www.philoinvestor.com/">philoinvestor.com</a></footer>
+</main>
+</body>
+</html>

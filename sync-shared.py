@@ -21,7 +21,7 @@ Usage:
 import re
 import sys
 
-LOGO_IMG = '<img src="/philo-owl-mark.png" alt="" width="240" height="255">'
+LOGO_IMG = '<img src="/philo-owl-mark.webp" alt="" width="240" height="255">'
 
 
 def cls(active):

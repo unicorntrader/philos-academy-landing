@@ -11,7 +11,7 @@ Rerun weekly with `node scripts/speed.mjs`. All figures are medians of 3 Lightho
 | /modules | 1.74s | 3.94s | 0.020 | 4040 KB |
 | /faq | 1.70s | 1.70s | 0.000 | 165 KB |
 
-## 2026-12-24, homepage changes, measured on a local server (commit d58e1bb)
+## 2026-12-24, homepage changes, measured on a local server (commit 936ed8b)
 
 Local times are not comparable with live times; compare rows in this table only.
 

@@ -121,15 +121,15 @@ NAV_CSS = '''    /* Fixed nav */
     }
     .topnav-logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:1rem;letter-spacing:-.01em;color:var(--ink);text-decoration:none;white-space:nowrap}
     .topnav-logo img{height:30px;width:auto;display:block}
-    .topnav-links{display:flex;align-items:center;gap:clamp(16px,3vw,30px)}
-    .topnav-links a{font-weight:600;font-size:15px;letter-spacing:0;color:var(--ink);text-decoration:none}
+    .topnav-links{display:flex;align-items:center;gap:clamp(12px,2.2vw,30px)}
+    .topnav-links a{white-space:nowrap;font-weight:600;font-size:15px;letter-spacing:0;color:var(--ink);text-decoration:none}
     .topnav-links a:hover{color:var(--brand-text)}
     .topnav-links a.current, .topnav-mobile-panel a.current{color:var(--brand-text)}
-    .topnav-links a.topnav-cta{background:var(--brand);color:#fff;padding:10px 20px;border-radius:999px;font-weight:700;white-space:nowrap;transition:background .6s ease,color .6s ease,box-shadow .6s ease}
+    .topnav-links a.topnav-cta{background:var(--brand);color:#fff;padding:6px 20px;border-radius:999px;font-size:1.1875rem;font-weight:700;white-space:nowrap;transition:background .6s ease,color .6s ease,box-shadow .6s ease}
     .topnav-links a.topnav-cta:hover{background:#fff;color:var(--brand-text);box-shadow:inset 0 0 0 2px var(--brand)}
     body{padding-top:66px}
 
-    .topnav-burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:26px;height:20px;background:none;border:none;cursor:pointer;padding:0;flex-shrink:0}
+    .topnav-burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;margin:-12px -9px;background:none;border:none;cursor:pointer;padding:12px 9px;flex-shrink:0}
     /* Whole-pixel height/translate (not 2.6px/7.6px) plus backface-visibility:hidden --
        subpixel values on a rotating transform inside a blurred (backdrop-filter) parent
        is a known WebKit ghosting trigger: the pre-transform line stays faintly visible
@@ -143,19 +143,19 @@ NAV_CSS = '''    /* Fixed nav */
       position:fixed; top:66px; left:0; right:0; z-index:199;
       background:rgba(255,255,255,.98); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
       display:flex; flex-direction:column;
-      max-height:0; overflow:hidden;
-      transition:max-height .3s ease;
+      max-height:0; overflow:hidden; visibility:hidden; /* hidden = closed links can't be tabbed to */
+      transition:max-height .3s ease,visibility 0s .3s;
     }
     /* border only when open -- max-height:0 collapses the content but a border-bottom
        still paints at that collapsed edge regardless, showing as a faint stray line
        sitting just under the header even while this panel is "closed" */
-    .topnav-mobile-panel.open{max-height:400px; border-bottom:1px solid rgba(44,62,74,.08)}
+    .topnav-mobile-panel.open{max-height:400px; visibility:visible; transition:max-height .3s ease,visibility 0s; border-bottom:1px solid rgba(44,62,74,.08)}
     .topnav-mobile-panel a{padding:13px 22px;font-weight:600;color:var(--ink);text-decoration:none;font-size:1rem;border-top:1px solid rgba(44,62,74,.06)}
     .topnav-mobile-panel a:first-child{border-top:none}
     .topnav-mobile-panel a:hover{color:var(--brand-text)}
     .topnav-mobile-panel a.topnav-cta{
-      background:var(--brand);color:#fff;text-align:center;border-radius:999px;font-weight:700;
-      margin:10px 22px 16px;border-top:none;padding:13px 20px;
+      background:var(--brand);color:#fff;text-align:center;border-radius:999px;font-size:1.1875rem;font-weight:700;
+      margin:10px 22px 16px;border-top:none;padding:10px 20px;
       transition:background .6s ease,color .6s ease,box-shadow .6s ease;
     }
     .topnav-mobile-panel a.topnav-cta:hover{background:#fff;color:var(--brand-text);box-shadow:inset 0 0 0 2px var(--brand)}

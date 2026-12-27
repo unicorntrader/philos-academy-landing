@@ -38,9 +38,9 @@
     *{margin:0;padding:0;box-sizing:border-box}
     body{font-family:'General Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;line-height:1.6;color:var(--ink);background:var(--cream);overflow-x:hidden}
     .container{max-width:1200px;margin:0 auto;padding:0 20px}
-    .cta-button-large{background:var(--brand);color:#fff;padding:16px 38px;border-radius:999px;text-decoration:none;font-weight:700;font-size:1.05rem;letter-spacing:-.01em;transition:background .6s ease,color .6s ease,box-shadow .6s ease,transform .2s ease;display:inline-block;border:2px solid var(--brand);cursor:pointer;font-family:inherit;line-height:normal;box-shadow:0 16px 30px rgba(242,106,31,.3)}
-    .cta-button-large:hover{background:transparent;color:var(--brand);transform:translateY(-2px);box-shadow:none}
-    .cta-button-ghost{background:transparent;color:var(--brand);padding:16px 38px;border-radius:999px;text-decoration:none;font-weight:700;font-size:1.05rem;letter-spacing:-.01em;transition:background .6s ease,color .6s ease,transform .2s ease;display:inline-block;border:2px solid var(--brand);cursor:pointer;font-family:inherit;line-height:normal}
+    .cta-button-large{background:var(--brand);color:#fff;padding:16px 38px;border-radius:999px;text-decoration:none;font-weight:700;font-size:1.1875rem;letter-spacing:-.01em;transition:background .6s ease,color .6s ease,box-shadow .6s ease,transform .2s ease;display:inline-block;border:2px solid var(--brand);cursor:pointer;font-family:inherit;line-height:normal;box-shadow:0 16px 30px rgba(242,106,31,.3)}
+    .cta-button-large:hover{background:transparent;color:var(--brand-text);transform:translateY(-2px);box-shadow:none}
+    .cta-button-ghost{background:transparent;color:var(--brand-text);padding:16px 38px;border-radius:999px;text-decoration:none;font-weight:700;font-size:1.1875rem;letter-spacing:-.01em;transition:background .6s ease,color .6s ease,transform .2s ease;display:inline-block;border:2px solid var(--brand);cursor:pointer;font-family:inherit;line-height:normal}
     .cta-button-ghost:hover{background:var(--brand);color:#fff;transform:translateY(-2px)}
 
     .h2{text-align:center;font-weight:900;line-height:1.1;color:var(--ink);font-size:clamp(1.75rem,5vw + .5rem,4rem);margin-bottom:20px}
@@ -100,15 +100,15 @@
     }
     .topnav-logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:1rem;letter-spacing:-.01em;color:var(--ink);text-decoration:none;white-space:nowrap}
     .topnav-logo img{height:30px;width:auto;display:block}
-    .topnav-links{display:flex;align-items:center;gap:clamp(16px,3vw,30px)}
-    .topnav-links a{font-weight:600;font-size:15px;letter-spacing:0;color:var(--ink);text-decoration:none}
+    .topnav-links{display:flex;align-items:center;gap:clamp(12px,2.2vw,30px)}
+    .topnav-links a{white-space:nowrap;font-weight:600;font-size:15px;letter-spacing:0;color:var(--ink);text-decoration:none}
     .topnav-links a:hover{color:var(--brand-text)}
     .topnav-links a.current, .topnav-mobile-panel a.current{color:var(--brand-text)}
-    .topnav-links a.topnav-cta{background:var(--brand);color:#fff;padding:10px 20px;border-radius:999px;font-weight:700;white-space:nowrap;transition:background .6s ease,color .6s ease,box-shadow .6s ease}
+    .topnav-links a.topnav-cta{background:var(--brand);color:#fff;padding:6px 20px;border-radius:999px;font-size:1.1875rem;font-weight:700;white-space:nowrap;transition:background .6s ease,color .6s ease,box-shadow .6s ease}
     .topnav-links a.topnav-cta:hover{background:#fff;color:var(--brand-text);box-shadow:inset 0 0 0 2px var(--brand)}
     body{padding-top:66px}
 
-    .topnav-burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:26px;height:20px;background:none;border:none;cursor:pointer;padding:0;flex-shrink:0}
+    .topnav-burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;margin:-12px -9px;background:none;border:none;cursor:pointer;padding:12px 9px;flex-shrink:0}
     /* Whole-pixel height/translate (not 2.6px/7.6px) plus backface-visibility:hidden --
        subpixel values on a rotating transform inside a blurred (backdrop-filter) parent
        is a known WebKit ghosting trigger: the pre-transform line stays faintly visible
@@ -122,19 +122,19 @@
       position:fixed; top:66px; left:0; right:0; z-index:199;
       background:rgba(255,255,255,.98); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
       display:flex; flex-direction:column;
-      max-height:0; overflow:hidden;
-      transition:max-height .3s ease;
+      max-height:0; overflow:hidden; visibility:hidden; /* hidden = closed links can't be tabbed to */
+      transition:max-height .3s ease,visibility 0s .3s;
     }
     /* border only when open -- max-height:0 collapses the content but a border-bottom
        still paints at that collapsed edge regardless, showing as a faint stray line
        sitting just under the header even while this panel is "closed" */
-    .topnav-mobile-panel.open{max-height:400px; border-bottom:1px solid rgba(44,62,74,.08)}
+    .topnav-mobile-panel.open{max-height:400px; visibility:visible; transition:max-height .3s ease,visibility 0s; border-bottom:1px solid rgba(44,62,74,.08)}
     .topnav-mobile-panel a{padding:13px 22px;font-weight:600;color:var(--ink);text-decoration:none;font-size:1rem;border-top:1px solid rgba(44,62,74,.06)}
     .topnav-mobile-panel a:first-child{border-top:none}
     .topnav-mobile-panel a:hover{color:var(--brand-text)}
     .topnav-mobile-panel a.topnav-cta{
-      background:var(--brand);color:#fff;text-align:center;border-radius:999px;font-weight:700;
-      margin:10px 22px 16px;border-top:none;padding:13px 20px;
+      background:var(--brand);color:#fff;text-align:center;border-radius:999px;font-size:1.1875rem;font-weight:700;
+      margin:10px 22px 16px;border-top:none;padding:10px 20px;
       transition:background .6s ease,color .6s ease,box-shadow .6s ease;
     }
     .topnav-mobile-panel a.topnav-cta:hover{background:#fff;color:var(--brand-text);box-shadow:inset 0 0 0 2px var(--brand)}
@@ -152,8 +152,8 @@
     .closing-cta{background:var(--brand);text-align:center;padding:clamp(56px,9vw,96px) 0}
     .closing-cta h2{color:#fff;font-size:clamp(1.75rem,5vw + .5rem,3.25rem);font-weight:900;line-height:1.1;margin-bottom:16px}
     .closing-cta p{color:rgba(255,255,255,.9);font-size:1.1rem;max-width:560px;margin:0 auto 32px;line-height:1.5}
-    .closing-cta .cta-button-ghost{border-color:#fff;color:#fff}
-    .closing-cta .cta-button-ghost:hover{background:#fff;color:var(--brand)}
+    .closing-cta .cta-button-ghost{background:#fff;border-color:#fff;color:var(--brand-text)}
+    .closing-cta .cta-button-ghost:hover{background:transparent;color:#fff}
 
     /* SYNC:FOOTER:START -- kept in sync across pages by sync-shared.py, edit there */
     footer{background:var(--cream);padding:clamp(52px,7vw,80px) 0 clamp(28px,4vw,40px);border-top:2px solid var(--brand)}

@@ -272,11 +272,9 @@
     .module-card{background:#fff;border:2px solid var(--line);border-radius:18px;padding:22px;flex:0 0 280px;text-align:center;scroll-snap-align:start;display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease,opacity .6s ease}
     .module-card:hover, .module-card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px -14px rgba(44,62,74,.28)}
     .module-card-tag{display:block;font-family:'General Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-text);margin-bottom:16px}
-    .module-card img{width:100%;height:196px;object-fit:contain;object-position:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;box-sizing:border-box;display:block;margin-bottom:20px;transition:transform .35s ease}
+    .module-card img{width:100%;height:196px;object-fit:contain;object-position:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;box-sizing:border-box;display:block;transition:transform .35s ease}
     .module-card:hover img, .module-card:focus-within img{transform:scale(1.05)}
-    .module-card-caption{font-family:'General Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:.85rem;font-weight:500;color:#1f2d37;line-height:1.4;margin:0;max-width:24ch;margin-left:auto;margin-right:auto}
-    .swap-img{position:relative;margin-bottom:20px}
-    .swap-img img{margin-bottom:0}
+    .swap-img{position:relative}
     .swap-img .swap-hover{position:absolute;inset:0;opacity:0;transition:opacity .35s ease,transform .35s ease}
     .module-card:hover .swap-hover, .module-card:focus-within .swap-hover{opacity:1}
     @media (max-width:640px){.module-card{flex:0 0 82%;max-width:300px}}
@@ -299,13 +297,7 @@
       transform:none;
     }
     #audience-fit-cards ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:4px 32px;}
-    #audience-fit-cards li{display:flex;align-items:center;gap:12px;margin:10px 0;color:var(--ink);font-size:1.1rem;line-height:1.5}
     @media (max-width:560px){#audience-fit-cards ul{grid-template-columns:1fr}}
-    #audience-fit-cards li::before{
-      content:"✓";flex-shrink:0;display:flex;align-items:center;justify-content:center;
-      width:22px;height:22px;border-radius:50%;background:#F26A1F;color:#fff;
-      font-size:.72rem;font-weight:800;
-    }
     #audience-fit-cards .cta{ text-align:center;margin-top:28px;}
 
     /* Results, Applied: before/after comparison cards */
@@ -469,8 +461,7 @@
     .bmc-floats{position:absolute;inset:0;pointer-events:none;z-index:0}
     .bmc-float{position:absolute;width:184px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:12px 14px 14px;box-shadow:0 14px 34px rgba(44,62,74,.10);display:flex;flex-direction:column;gap:4px;rotate:var(--r,0deg);opacity:0;animation:heroReveal .8s ease forwards,bmcBob 7s ease-in-out infinite}
     .bmc-float img{width:100%;height:92px;object-fit:contain;background:#fff;border-radius:12px;margin-bottom:6px}
-    .bmc-float-tag{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-text)}
-    .bmc-float-cap{font-size:13px;font-weight:600;line-height:1.3;color:var(--ink)}
+    .bmc-float-tag{text-align:center;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-text)}
     .bmc-f1{left:3%;top:9%;--r:-6deg;animation-delay:.6s,0s}
     .bmc-f2{left:9%;top:35%;--r:4deg;animation-delay:.75s,-2s}
     .bmc-f3{left:3.5%;top:61%;--r:-3deg;animation-delay:.9s,-4s}
@@ -487,8 +478,11 @@
     .h2{line-height:1.06}
 
     /* Why Join: open two-column checklist with outlined check circles */
-    #audience-fit-cards li{align-items:flex-start;gap:14px;font-size:1.05rem}
-    #audience-fit-cards li::before{content:"";width:24px;height:24px;margin-top:1px;border-radius:50%;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 12.5l3.2 3.2L17 9' fill='none' stroke='%232C3E4A' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat;border:1.5px solid var(--ink)}
+    #audience-fit-cards .h2{font-size:clamp(28px,5.2vw,48px)}
+    #audience-fit-cards li{display:flex;align-items:flex-start;gap:14px;margin:10px 0;color:var(--ink);font-size:clamp(1.1rem,1.6vw,1.2rem);line-height:1.45}
+    #audience-fit-cards li span{text-wrap:balance} /* no single word left on a second line */
+    #audience-fit-cards li strong{font-weight:700}
+    #audience-fit-cards li::before{content:"";flex-shrink:0;width:26px;height:26px;margin-top:1px;border-radius:50%;background:var(--brand) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 12.5l3.2 3.2L17 9' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/22px no-repeat}
   </style>
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
@@ -499,7 +493,7 @@
     <a href="#top" class="topnav-logo"><img src="/philo-owl-mark.webp" alt="" width="240" height="255">Philo's Academy</a>
     <nav class="topnav-links">
       <a href="#outcomes">Outcomes</a>
-      <a href="#audience-fit-cards">Why Join</a>
+      <a href="#audience-fit-cards">Is this for you?</a>
       <a href="#inside-the-course">Course</a>
       <a href="/faq">FAQ</a>
       <a href="/library">Library</a>
@@ -511,7 +505,7 @@
   </header>
   <div class="topnav-mobile-panel" id="navMobilePanel">
     <a href="#outcomes">Outcomes</a>
-    <a href="#audience-fit-cards">Why Join</a>
+    <a href="#audience-fit-cards">Is this for you?</a>
     <a href="#inside-the-course">Course</a>
     <a href="/faq">FAQ</a>
     <a href="/library">Library</a>
@@ -655,12 +649,12 @@
     </div>
 
     <div class="bmc-floats" aria-hidden="true">
-      <div class="bmc-float bmc-f1"><img src="/looks-cheap.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span class="bmc-float-tag">Value Traps</span><span class="bmc-float-cap">It looks cheap right up until it isn't.</span></div>
-      <div class="bmc-float bmc-f2"><img src="/idea-funnel.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span class="bmc-float-tag">Idea Sourcing</span><span class="bmc-float-cap">The pipeline most investors never bother to build.</span></div>
-      <div class="bmc-float bmc-f3"><img src="/worst-enemy.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span class="bmc-float-tag">Investor Psychology</span><span class="bmc-float-cap">The voice in your head is not on your side.</span></div>
-      <div class="bmc-float bmc-f4"><img src="/market-dimensions.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span class="bmc-float-tag">Market Structure</span><span class="bmc-float-cap">The map most investors never learn to read.</span></div>
-      <div class="bmc-float bmc-f5"><img src="/management-differential.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span class="bmc-float-tag">Management Differential</span><span class="bmc-float-cap">One dollar. Two managements. Worlds apart.</span></div>
-      <div class="bmc-float bmc-f6"><img src="/circle-of-competence.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span class="bmc-float-tag">Circle of Competence</span><span class="bmc-float-cap">You know less than you think. That's the risk.</span></div>
+      <div class="bmc-float bmc-f1"><img src="/looks-cheap.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span class="bmc-float-tag">Value Traps</span></div>
+      <div class="bmc-float bmc-f2"><img src="/idea-funnel.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span class="bmc-float-tag">Idea Sourcing</span></div>
+      <div class="bmc-float bmc-f3"><img src="/worst-enemy.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span class="bmc-float-tag">Investor Psychology</span></div>
+      <div class="bmc-float bmc-f4"><img src="/market-dimensions.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span class="bmc-float-tag">Market Structure</span></div>
+      <div class="bmc-float bmc-f5"><img src="/management-differential.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span class="bmc-float-tag">Management Differential</span></div>
+      <div class="bmc-float bmc-f6"><img src="/circle-of-competence.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><span class="bmc-float-tag">Circle of Competence</span></div>
     </div>
 
     <div class="hero-scenery" aria-hidden="true">
@@ -803,17 +797,14 @@
         <div class="module-card">
           <span class="module-card-tag">Value Traps</span>
           <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/looks-cheap.webp" decoding="async" alt="A falling stock chart shaped like a knife, with speech bubbles repeating &quot;looks cheap&quot; on the way down."><noscript><img src="/looks-cheap.webp" loading="lazy" alt="A falling stock chart shaped like a knife, with speech bubbles repeating &quot;looks cheap&quot; on the way down."></noscript>
-          <p class="module-card-caption">It looks cheap right up until it isn't.</p>
         </div>
         <div class="module-card">
           <span class="module-card-tag">Idea Sourcing</span>
           <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/idea-funnel.webp" decoding="async" alt="A funnel diagram narrowing from Sourcing to Filtering to Analysis to Investment."><noscript><img src="/idea-funnel.webp" loading="lazy" alt="A funnel diagram narrowing from Sourcing to Filtering to Analysis to Investment."></noscript>
-          <p class="module-card-caption">The pipeline most investors never bother to build.</p>
         </div>
         <div class="module-card">
           <span class="module-card-tag">Market Structure</span>
           <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/market-dimensions.webp" decoding="async" alt="A pyramid diagram: Time, Value, Growth, and Themes stacked bottom to top."><noscript><img src="/market-dimensions.webp" loading="lazy" alt="A pyramid diagram: Time, Value, Growth, and Themes stacked bottom to top."></noscript>
-          <p class="module-card-caption">The map most investors never learn to read.</p>
         </div>
         <div class="module-card" tabindex="0">
           <span class="module-card-tag">Circle of Competence</span>
@@ -821,37 +812,30 @@
             <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/circle-of-competence.webp" decoding="async" alt="A red ring labeled What We Think We Know surrounding a smaller center labeled What We Know." class="swap-base"><noscript><img src="/circle-of-competence.webp" loading="lazy" alt="A red ring labeled What We Think We Know surrounding a smaller center labeled What We Know." class="swap-base"></noscript>
             <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/circle-of-competence-leverage.webp" decoding="async" alt="The same idea as concentric rings: a red outer ring labeled What We Think We Know, a green ring labeled Expansion, and a white center labeled What We Know." class="swap-hover"><noscript><img src="/circle-of-competence-leverage.webp" loading="lazy" alt="The same idea as concentric rings: a red outer ring labeled What We Think We Know, a green ring labeled Expansion, and a white center labeled What We Know." class="swap-hover"></noscript>
           </div>
-          <p class="module-card-caption">You know less than you think. That's the risk.</p>
         </div>
         <div class="module-card">
           <span class="module-card-tag">Investor Psychology</span>
           <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/worst-enemy.webp" decoding="async" alt="A cartoon brain split into fear, FOMO, greed, and rationalizing, with two figures squaring off against each other."><noscript><img src="/worst-enemy.webp" loading="lazy" alt="A cartoon brain split into fear, FOMO, greed, and rationalizing, with two figures squaring off against each other."></noscript>
-          <p class="module-card-caption">The voice in your head is not on your side.</p>
         </div>
         <div class="module-card">
           <span class="module-card-tag">Investor Archetypes</span>
           <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/investor-archetypes.webp" decoding="async" alt="Three investor archetypes: one panicking amid crash headlines and rumors, one calmly working through annual reports and a checklist, and a wizard holding a book labelled Compound Knowledge."><noscript><img src="/investor-archetypes.webp" loading="lazy" alt="Three investor archetypes: one panicking amid crash headlines and rumors, one calmly working through annual reports and a checklist, and a wizard holding a book labelled Compound Knowledge."></noscript>
-          <p class="module-card-caption">Which investor are you actually being right now?</p>
         </div>
         <div class="module-card">
           <span class="module-card-tag">Management Quality</span>
           <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/management-leverage.webp" decoding="async" alt="A seesaw: bad management tips the business downward, good management tips it upward."><noscript><img src="/management-leverage.webp" loading="lazy" alt="A seesaw: bad management tips the business downward, good management tips it upward."></noscript>
-          <p class="module-card-caption">The variable that quietly decides everything.</p>
         </div>
         <div class="module-card">
           <span class="module-card-tag">Management Lifecycle</span>
           <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/company-lifecycle.webp" decoding="async" alt="An S-curve of company value over time split into three phases: Early and Growth (poor, smart and driven), Late (fat, rich and happy), and Decline (ego and options)."><noscript><img src="/company-lifecycle.webp" loading="lazy" alt="An S-curve of company value over time split into three phases: Early and Growth (poor, smart and driven), Late (fat, rich and happy), and Decline (ego and options)."></noscript>
-          <p class="module-card-caption">Every management team changes. Do you notice in time?</p>
         </div>
         <div class="module-card">
           <span class="module-card-tag">Management Differential</span>
           <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/management-differential.webp" decoding="async" alt="A bar chart comparing a $1 investment's outcome under two managements: $150, a 150x gain, in blue versus $0.24, a 76% loss, in red, a roughly 1,000x management differential."><noscript><img src="/management-differential.webp" loading="lazy" alt="A bar chart comparing a $1 investment's outcome under two managements: $150, a 150x gain, in blue versus $0.24, a 76% loss, in red, a roughly 1,000x management differential."></noscript>
-          <p class="module-card-caption">One dollar. Two managements. Worlds apart.</p>
         </div>
         <div class="module-card">
           <span class="module-card-tag">Textbook Theory</span>
           <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/textbook-theory.webp" decoding="async" alt="An ice cube labeled Economics melting away in a hand, then gone entirely."><noscript><img src="/textbook-theory.webp" loading="lazy" alt="An ice cube labeled Economics melting away in a hand, then gone entirely."></noscript>
-          <p class="module-card-caption">Clean on paper. First to melt in real markets.</p>
         </div>
       </div>
       <div class="strip-nav">
@@ -865,17 +849,17 @@
   <section id="audience-fit-cards" class="section-pad bg-white">
     <div class="wrap">
       <div class="section-shell">
-        <h2 class="h2">Why Join</h2>
+        <h2 class="h2">Is this for you?</h2>
         <p class="section-lead">From beginners to professionals, here's who's already inside Philo's Academy.</p>
         <div class="cards">
           <article class="card" style="--delay:.05s;">
             <ul>
-              <li>Beginners building their foundation</li>
-              <li>ETF investors moving into stock-picking</li>
-              <li>Professionals sharpening their edge</li>
-              <li>Macro thinkers adding bottom-up conviction</li>
-              <li>Thematic investors expanding beyond one sector</li>
-              <li>Rebuilders regaining confidence after setbacks</li>
+              <li><span><strong>Beginners</strong> building their foundation</span></li>
+              <li><span><strong>ETF investors</strong> moving into stock-picking</span></li>
+              <li><span><strong>Professionals</strong> sharpening their edge</span></li>
+              <li><span><strong>Macro thinkers</strong> adding bottom-up conviction</span></li>
+              <li><span><strong>Thematic investors</strong> expanding beyond one sector</span></li>
+              <li><span><strong>Rebuilders</strong> regaining confidence after setbacks</span></li>
             </ul>
           </article>
         </div>
@@ -1027,7 +1011,7 @@
       <div class="footer-col">
         <h5>Explore</h5>
         <a href="#outcomes">Outcomes</a>
-        <a href="#audience-fit-cards">Why Join</a>
+        <a href="#audience-fit-cards">Is this for you?</a>
         <a href="#inside-the-course">Course</a>
         <a href="/faq">FAQ</a>
       </div>

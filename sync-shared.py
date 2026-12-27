@@ -38,7 +38,7 @@ def nav_links(page):
     faq_c = cls(page == 'faq')
     return (
         f'<a href="{course_href}">Outcomes</a>\n'
-        f'      <a href="{fit_href}">Why Join</a>\n'
+        f'      <a href="{fit_href}">Is this for you?</a>\n'
         f'      <a href="{inside_href}"{inside_c}>Course</a>\n'
         f'      <a href="/faq"{faq_c}>FAQ</a>\n'
         f'      <a href="/library">Library</a>'
@@ -81,7 +81,7 @@ def build_footer(page):
       <div class="footer-col">
         <h5>Explore</h5>
         <a href="{course_href}">Outcomes</a>
-        <a href="{fit_href}">Why Join</a>
+        <a href="{fit_href}">Is this for you?</a>
         <a href="{inside_href}">Course</a>
         <a href="/faq">FAQ</a>
       </div>
